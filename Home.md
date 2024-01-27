@@ -3,7 +3,7 @@
 | Table of Contents  |
 | ------------- |
 | [Project Board/Sprint List](https://github.com/users/FlameSpyro/projects/3) |
-| Weekly Reflections |
+| [Weekly Reflections](https://github.com/FlameSpyro/Cyber-Security-Survival-Kit/wiki/Reflections) |
 | References |
 | ------------- |
 | ------------- |
