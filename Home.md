@@ -5,9 +5,8 @@
 | [Project Board/Sprint List](https://github.com/users/FlameSpyro/projects/3) |
 | [Weekly Reflections](https://github.com/FlameSpyro/Cyber-Security-Survival-Kit/wiki/Reflections) |
 | References |
-| ------------- |
-| ------------- |
-| ------------- |
+| Environment Chart |
+| Topic Decomposition |
 
 
 ***
