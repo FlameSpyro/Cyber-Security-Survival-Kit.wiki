@@ -1,9 +1,9 @@
 # Surival Kit Wiki
 
 | Table of Contents  |
-| ------------- |
-| ------------- |
-| ------------- |
+| [Project Board/Sprint List](https://github.com/users/FlameSpyro/projects/3) |
+| Weekly Reflections |
+| References |
 | ------------- |
 | ------------- |
 | ------------- |
