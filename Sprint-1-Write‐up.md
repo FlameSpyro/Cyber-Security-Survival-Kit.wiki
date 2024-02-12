@@ -1,4 +1,4 @@
-# Sprint 1: Warmup + Reworking
+# Sprint 1 Statement: Warmup + Reworking
 * Last semester I failed to put enough time into my project's original versions, leaving the original GitHub to be seen as completely lackluster. Now that the topic for my project was combined and going from a different perspective I found it best to restart all my documentation to be properly updated and documented for my steps leading to this week. This week was more about getting into the groove for my project with planning, research and topics I would like to cover.
 
 ***
