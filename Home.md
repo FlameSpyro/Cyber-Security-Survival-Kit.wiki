@@ -7,7 +7,7 @@
 | References |
 | Environment Chart |
 | Topic Decomposition |
-| Sprint 1 Write-up |
+| [Sprint 1 Write-up](https://github.com/FlameSpyro/Cyber-Security-Survival-Kit/wiki/Sprint-1-Write%E2%80%90up) |
 
 ***
 
