@@ -11,5 +11,8 @@
 | Windows 10 Backup and Restore: A Comprehensive Guide | [Link](https://www.dell.com/support/kbdoc/en-us/000193501/how-to-backup-and-restore-in-windows-10#:~:text=Backup%20Your%20Computer%20with%20File,your%20backups%20(Figure%201).) |
 | ublock origin homepage | [Link](https://ublockorigin.com/) |
 | The ultimate guide to managing your passwords | [Link](https://www.washingtonpost.com/technology/2023/05/04/passwords-tips-privacy/) |
+| How to Create a System Image Backup of Windows 10 and Recover from it - PowerShell | [AvoidErrors Youtube](https://www.youtube.com/watch?v=CxpdlWjjpOQ) |
+
+
 
 
