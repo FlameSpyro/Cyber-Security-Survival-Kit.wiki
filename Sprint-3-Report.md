@@ -19,3 +19,4 @@ There was two main routes that I could go with:
 After breaking these down and with guidance from my professor, I decided to jump on the second option. This will set me back a bit but now I have a much better direction for what I want. Also, he helped me breakdown what to start with. For the remainder of this sprint I will be looking for 3 subjects under 3 different aspects of security. These have been properly planned out and ready to be worked on in sprint 3 which have comments like this.
 
 Finally, my professor is going to help me stay on top of my project to help me ensure this gets finished and that I don't stray too far from my plans. Overall, this was a very important meeting for the project and marks most likely the last major shift in my project. I have a lot of work ahead of me, but as long as work step by step, this project will be completed.
+
