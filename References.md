@@ -13,6 +13,7 @@
 | How to Create a System Image Backup of Windows 10 and Recover from it - PowerShell | [AvoidErrors Youtube](https://www.youtube.com/watch?v=CxpdlWjjpOQ) |
 | How to Create a Powershell Menu GUI | [Danny from SmartHome Pursuits](https://smarthomepursuits.com/how-to-create-a-powershell-menu-gui/) |
 | Defender | [Microsoft Defender Module](https://learn.microsoft.com/en-us/powershell/module/defender/?view=windowsserver2022-ps) |
+| How to compare file on local PC and github? | [Stack Overflow Forums](https://stackoverflow.com/questions/72918230/how-to-compare-file-on-local-pc-and-github)|
 
 
 
