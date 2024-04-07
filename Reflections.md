@@ -31,6 +31,8 @@ The file check feature was included in there aswell. Originally this was going t
 
 The actions.ps1 file has all the commands and work done. The testing on my VM windows 10 machine all came back working perfectly! Im going to check off the scripting task as complete as there is little to no coding left besides changing the manual button to link to the actual manual!
 
+There were a lot of unique errors I ran into while implementing each and every feature requiring a different solution for each. Id say each feature took about an hour or two to implement.
+
 From here on out its going to be polishing the code a bit, documentation, presentation/demo, and final paper!
 
 * [GUI_4.0](https://github.com/FlameSpyro/Cyber-Security-Survival-Kit/blob/main/Code/GUI/GUI_4.0.ps1)
