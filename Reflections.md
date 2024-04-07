@@ -22,3 +22,17 @@ Security Onion is up and running. There isn't much different compared to last we
 # Week 10
 This week was focused on a massive shift in the project. In order to match my computer novice audience, I have decided to cut down on the environment and drop security onion as it was more focused towards an enterprise. So the current running environment is a actively running Windows 10 vm machine and a ubuntu machine as the attacker machine. The old checks and cards were moved into sprint 2 as most of that was done anyways. Week 3 has been dedicated to research methods and much more. For a better explanation and summary of the shift and my current work, please consult the project post [here](https://github.com/FlameSpyro/Cyber-Security-Survival-Kit/issues/14). From here I have been doing research of security methods for the detection, prevention, and recovery process of an attack, these are currently being filled out under the project board comments so please take a look if your interested! I am now working with my professor to help me with extra eyes on the project to ensure this is in a much more finished state at the time. While im back to research I have a few ideas to compile all my rules and methods in a more kit packed form for anyone to use! I have a lot of work ahead of me, but I'm determined to get this all done as its a subject im really passionate about.
 
+# Week 11
+(Also in the [project board](https://github.com/FlameSpyro/Cyber-Security-Survival-Kit/issues/19))
+
+The script is pretty much in a completed and functional state! I uploaded GUI_4.0 as the latest and greatest version that I have been creating over the course of this past week! Took a lot of time and testing but all the buttons are layed out in the best way and all features fully work!
+
+The file check feature was included in there aswell. Originally this was going to be on its own script as a launcher but this feels too important to do that so I made it so that and the GUI runs when the file check passes and will be turned into an executable when submitted!.
+
+The actions.ps1 file has all the commands and work done. The testing on my VM windows 10 machine all came back working perfectly! Im going to check off the scripting task as complete as there is little to no coding left besides changing the manual button to link to the actual manual!
+
+From here on out its going to be polishing the code a bit, documentation, presentation/demo, and final paper!
+
+* [GUI_4.0](https://github.com/FlameSpyro/Cyber-Security-Survival-Kit/blob/main/Code/GUI/GUI_4.0.ps1)
+* [actions.ps1](https://github.com/FlameSpyro/Cyber-Security-Survival-Kit/blob/main/Code/Commands/actions.ps1)
+
