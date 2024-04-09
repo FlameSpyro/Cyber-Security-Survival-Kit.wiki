@@ -14,6 +14,9 @@
 | How to Create a Powershell Menu GUI | [Danny from SmartHome Pursuits](https://smarthomepursuits.com/how-to-create-a-powershell-menu-gui/) |
 | Defender | [Microsoft Defender Module](https://learn.microsoft.com/en-us/powershell/module/defender/?view=windowsserver2022-ps) |
 | How to compare file on local PC and github? | [Stack Overflow Forums](https://stackoverflow.com/questions/72918230/how-to-compare-file-on-local-pc-and-github)|
+| Creating a custom input box(Windows Forms) | [Microsoft Learn Page](https://learn.microsoft.com/en-us/powershell/scripting/samples/creating-a-custom-input-box?view=powershell-7.4) |
+| PowerShell GUI – Howto get started | [Rudy Mens LazyAdmin Tutorial](https://lazyadmin.nl/powershell/powershell-gui-howto-get-started/) |
+| Building Forms with PowerShell – Part 1  | [Stephanie Peters PDF](https://eddiejackson.net/web_documents/Building_Forms_with_PowerShell_Part1.pdf) |
 
 
 
