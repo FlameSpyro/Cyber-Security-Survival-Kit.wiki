@@ -38,3 +38,6 @@ From here on out its going to be polishing the code a bit, documentation, presen
 * [GUI_4.0](https://github.com/FlameSpyro/Cyber-Security-Survival-Kit/blob/main/Code/GUI/GUI_4.0.ps1)
 * [actions.ps1](https://github.com/FlameSpyro/Cyber-Security-Survival-Kit/blob/main/Code/Commands/actions.ps1)
 
+# Week 12
+
+As for this week, most of my work last week was a majority of the programming side of the project. This week was all about documentation. I have been creating a step by step guide for how to use the kit and the steps to install, what the buttons do, how it helps your computer and other safety measures. This guide will be accessible on both the GitHub and the install zip file! I wanted to dedicate the last weeks of development on this as its just as important to tackle, this is to provide more context as to what's exactly being done with the machine. This wasn't fully finished though and will be wrapped up in the upcoming days. Presentation and report will take up the rest!
