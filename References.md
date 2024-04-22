@@ -1,3 +1,5 @@
+# Table Format
+
 | Name  | Link/Author |
 | ------------- | ------------- |
 | Cybersecurity for Dummies (All in one)  | [Joseph Steinberg](https://www.amazon.com/Cybersecurity-All-Dummies-Joseph-Steinberg/dp/139415285X) |
@@ -17,6 +19,9 @@
 | Creating a custom input box(Windows Forms) | [Microsoft Learn Page](https://learn.microsoft.com/en-us/powershell/scripting/samples/creating-a-custom-input-box?view=powershell-7.4) |
 | PowerShell GUI – Howto get started | [Rudy Mens LazyAdmin Tutorial](https://lazyadmin.nl/powershell/powershell-gui-howto-get-started/) |
 | Building Forms with PowerShell – Part 1  | [Stephanie Peters PDF](https://eddiejackson.net/web_documents/Building_Forms_with_PowerShell_Part1.pdf) |
+
+# Work Cited
+
 
 
 
