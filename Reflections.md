@@ -41,3 +41,6 @@ From here on out its going to be polishing the code a bit, documentation, presen
 # Week 12
 
 As for this week, most of my work last week was a majority of the programming side of the project. This week was all about documentation. I have been creating a step by step guide for how to use the kit and the steps to install, what the buttons do, how it helps your computer and other safety measures. This guide will be accessible on both the GitHub and the install zip file! I wanted to dedicate the last weeks of development on this as its just as important to tackle, this is to provide more context as to what's exactly being done with the machine. This wasn't fully finished though and will be wrapped up in the upcoming days. Presentation and report will take up the rest!
+
+# Week 13
+Here we are! Probably my last update for the week. There isnt much left to be said besides I have been finishing my documentation and test from a fresh machine which has been going great! I did run into some errors at first because of file location but that's all been solved by now! For a more in depth explanation of that please check my [sprint 4 report](https://github.com/FlameSpyro/Cyber-Security-Survival-Kit/wiki/Sprint-4-Report) for a in depth look + demo
