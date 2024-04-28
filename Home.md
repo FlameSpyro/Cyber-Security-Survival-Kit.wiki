@@ -1,4 +1,4 @@
-# Surival Kit Wiki
+# Cyber Security Survival Kit Wiki
 
 | Table of Contents  |
 | ------------- |
